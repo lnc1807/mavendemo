@@ -47,5 +47,5 @@ jobs:
           file: ./Dockerfile
           push: true
           tags: |
-            ${{ secrets.DOCKERHUB_USERNAME }}/student-marksss:latest
-            ${{ secrets.DOCKERHUB_USERNAME }}/student-marksss:${{ github.sha }}
+            ${{ secrets.DOCKERHUB_USERNAME }}/jenkins-docker-demo:latest
+            ${{ secrets.DOCKERHUB_USERNAME }}/jenkins-docker-demo:${{ github.sha }}
